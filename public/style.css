@@ -1,0 +1,88 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    background-color: white;
+    width: 350px;
+    max-width: 100%;
+    margin: 50px auto;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+p {
+    text-align: center;
+    color: #666;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: black;
+}
+
+.result {
+    margin-top: 20px;
+    padding: 15px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.underweight {
+    background-color: lightblue;
+    color: blue;
+}
+
+.normal {
+    background-color: lightgreen;
+    color: green;
+}
+
+.overweight {
+    background-color: lightyellow;
+    color: yellow;
+}
+
+.obese {
+    background-color: pink;
+    color: red;
+}
+
+.back-button {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: black;
+}
