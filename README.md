@@ -17,7 +17,6 @@ npm install express
 
 The package.json file was created automatically and Express was added as a project dependency.
 
-Screenshot:
 <img width="504" height="59" alt="{C3B6721A-9771-4C94-A970-E2A43FA49733}" src="https://github.com/user-attachments/assets/4d61b06d-9629-45ec-b7ff-b1143417dfee" />
 <img width="567" height="55" alt="{0B87038E-0385-4710-9D64-825B27D8844E}" src="https://github.com/user-attachments/assets/e3a9c221-88d9-4159-af54-77f9d71a5f9c" />
 
@@ -35,7 +34,6 @@ public/style.css - contains the CSS styles.
 
 package.json - contains project information and dependencies.
 
-Screenshot:
 <img width="284" height="305" alt="{61421C85-5A22-441F-960D-484A81A38413}" src="https://github.com/user-attachments/assets/d2be5fab-139a-40a1-a774-d1c3c4572cac" />
 
 
@@ -56,7 +54,6 @@ app.use(express.static('public'));
 
 This allows the browser to access static files such as HTML and CSS.
 
-Screenshot:
 <img width="594" height="109" alt="{641BBC5A-F256-41DD-87DE-DD556D4DADB2}" src="https://github.com/user-attachments/assets/d569225e-d03a-42b1-a2d0-86ec534efd28" />
 
 
@@ -75,7 +72,6 @@ This route receives the user's weight and height, validates the input and calcul
 
 The POST request is used to send form data to the server.
 
-Screenshot:
 <img width="679" height="318" alt="{E61A56A3-92EF-4A85-9E46-78F54B7DFF80}" src="https://github.com/user-attachments/assets/0e1ddb96-676e-431a-83a4-cca450f949ee" />
 
 
@@ -97,7 +93,7 @@ Both values are finite numbers.
 Both values are greater than zero.
 
 If the input is invalid, the server returns an error response with status code 400.
-Screenshot:
+
 <img width="612" height="472" alt="{F2A870FB-A7CA-49E2-BA4B-3436B0B1451C}" src="https://github.com/user-attachments/assets/44d4a1e2-8532-4375-bc04-ec5905b1cf1c" />
 
 
@@ -117,7 +113,6 @@ CSS was used to style the form, input fields, button and result section.
 Different background colors are used for BMI categories.
 The form also uses basic HTML validation with required fields and minimum values.
 
-Screenshot:
 <img width="568" height="432" alt="{044EAC75-02FC-4E96-A571-4CF94B613D9A}" src="https://github.com/user-attachments/assets/cb7617fe-d6b6-415c-9abe-3a5b852f5c28" />
 <img width="434" height="378" alt="{E2A82A91-AE5C-4FB2-A12B-C5EA942423EF}" src="https://github.com/user-attachments/assets/10562cf5-aec2-4007-834c-4ce675f79b3b" />
 <img width="464" height="503" alt="{D057C11B-13E7-4B12-A0E5-F5F80EDBC9DB}" src="https://github.com/user-attachments/assets/8638b70f-d2af-4f69-9141-89e2c1f98472" />
@@ -127,8 +122,6 @@ Screenshot:
 8. Application Testing
 
 I tested the application using different weight and height values to check whether the BMI calculation and category selection work correctly.I also tested invalid input values, including empty fields, zero and negative numbers.
-
-Screenshots:
 
 Normal Weight
 <img width="637" height="381" alt="{5CCA2E94-DFD2-4B0E-B4DC-78A0E736E042}" src="https://github.com/user-attachments/assets/97c9dbe3-489c-4d60-b9a0-55a2903adb1c" />
@@ -153,7 +146,7 @@ Obese
 Invalid Input
 <img width="579" height="388" alt="{DB896529-EC3D-437D-B679-7C9E001C7DB0}" src="https://github.com/user-attachments/assets/cf3a994e-7b96-42d6-a608-4fb9d4b71fdd" />
 
-10. Summary
+9. Summary
 
 During this assignment, I created a BMI Calculator using Node.js and Express.
 
